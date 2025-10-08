@@ -1,0 +1,24 @@
+commit 0f29e304f0c7e79cec933a68a7af9effd7c272d0
+Merge: 15fbfb8 24201ba
+Author: NguyenChiDai <dai.nguyen.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 17:59:51 2025 +0700
+
+    Merge branch 'feature-sqrt'
+
+commit 15fbfb80ae2fcc144f441f06b6846db3a6d0d44b
+Author: NguyenChiDai <dai.nguyen.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 17:58:03 2025 +0700
+
+    Refactor: Reorder operator keys
+
+commit 24201bad0012589bd07c17d08917e874e8f5545b
+Author: NguyenChiDai <dai.nguyen.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 17:55:27 2025 +0700
+
+    Feature: Add square root functionality
+
+commit 94a186ca0cf78afc6cdda3eb5cce4eb845e0bd3d
+Author: NguyenChiDai <dai.nguyen.cit23@eiu.edu.vn>
+Date:   Wed Oct 8 17:51:58 2025 +0700
+
+    Initial commit: Add base calculator project files
